@@ -1,0 +1,21 @@
+{
+  "data_path": "C:\\Users\\An\u017ee\\Desktop\\SKOOL\\2.st\\Magistrska\\data1.txt",
+  "n_points": 20,
+  "point_dimension": 3,
+  "n_edges_in_filtration": 190,
+  "h0_method": "matrix",
+  "h1_status": "not_requested",
+  "h0": {
+    "intervals": 20,
+    "finite_intervals": 19,
+    "essential_intervals": 1,
+    "min_finite_death": 0.12558103905862644,
+    "median_finite_death": 0.12558103905862672,
+    "max_finite_death": 0.12558103905862694
+  },
+  "h1": {
+    "intervals": 0,
+    "finite_intervals": 0,
+    "essential_intervals": 0
+  }
+}

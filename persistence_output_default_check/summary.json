@@ -1,0 +1,20 @@
+{
+  "data_path": "C:\\Users\\An\u017ee\\Desktop\\SKOOL\\2.st\\Magistrska\\data1.txt",
+  "n_points": 2500,
+  "point_dimension": 3,
+  "max_homology_dim": 0,
+  "method": "union-find",
+  "status": "computed",
+  "simplex_counts": {
+    "0": 2500,
+    "1": 3123750
+  },
+  "h0": {
+    "intervals": 2500,
+    "finite_intervals": 2499,
+    "essential_intervals": 1,
+    "min_finite_death": 2.7755575615628914e-17,
+    "median_finite_death": 1.1673851243905792e-15,
+    "max_finite_death": 0.12558103905862678
+  }
+}
